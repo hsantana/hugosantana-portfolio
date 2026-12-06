@@ -251,6 +251,62 @@
       margin-top: 4px;
     }
 
+    /* ── Grouped company (sub-projects) ───────────────────── */
+    .logo-mono {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 12px;
+      font-weight: 600;
+      color: #555;
+      letter-spacing: -0.02em;
+    }
+
+    .subprojects { margin-top: 8px; }
+
+    .sub { border-top: 1px solid #f0f0f0; }
+    .sub:last-child { border-bottom: 1px solid #f0f0f0; }
+
+    .sub summary {
+      list-style: none;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 7px 0;
+      cursor: pointer;
+    }
+
+    .sub summary::-webkit-details-marker { display: none; }
+
+    .sub-logo {
+      flex-shrink: 0;
+      width: 22px;
+      height: 22px;
+      border-radius: 5px;
+      border: 1px solid #e8e8e8;
+      background: #f3f3f3;
+      overflow: hidden;
+    }
+
+    .sub-logo img { width: 100%; height: 100%; object-fit: contain; display: block; }
+
+    .sub-name { font-size: 13px; font-weight: 600; flex: 1; min-width: 0; }
+    .sub-name a { color: #111; text-decoration: none; }
+    .sub-name a:hover { color: #888; }
+    .sub-name a .ext-icon { margin-left: 3px; font-size: 10px; color: #bbb; }
+
+    .sub-chevron {
+      font-size: 10px;
+      color: #bbb;
+      transition: transform 0.15s;
+    }
+
+    .sub summary:hover .sub-chevron { color: #666; }
+    .sub[open] .sub-chevron { transform: rotate(90deg); }
+
+    .sub-body { padding: 0 0 10px 32px; }
+    .sub-body .entry-desc { margin-top: 2px; }
+
     /* ── Logo placeholder ─────────────────────────────────── */
     .logo {
       flex-shrink: 0;
@@ -589,60 +645,80 @@
         </div>
 
         <div class="entry">
-          <div class="logo"><img src="logos/indexy.jpg" alt="Indexy"></div>
+          <div class="logo logo-mono">CB</div>
           <div class="entry-body">
-            <div class="entry-company"><a href="https://indexy.xyz" target="_blank" rel="noopener">Indexy <span class="ext-icon">↗</span></a></div>
+            <div class="entry-company">Campo Base Labs</div>
             <div class="entry-role">Founder</div>
-            <div class="entry-meta">Feb 2025 – Present · Remote</div>
-            <div class="entry-desc">Founded an analytics and financial platform for AI-powered crypto indexes with 10k users, 1.6k indexes and 5k tracked assets.</div>
-            <div class="stack">
-              <span class="tag">Ethereum/Base</span>
-              <span class="tag">Privy</span>
-              <span class="tag">Coingecko</span>
-              <span class="tag">SQL</span>
-              <span class="tag">Render</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="entry">
-          <div class="logo"><img src="logos/blind.gallery.jpg" alt="Blind Gallery"></div>
-          <div class="entry-body">
-            <div class="entry-company"><a href="https://blindgallery.xyz" target="_blank" rel="noopener">Blind Gallery & Academy <span class="ext-icon">↗</span></a></div>
-            <div class="entry-role">Founder</div>
-            <div class="entry-meta">Jun 2022 – Mar 2025 · Remote</div>
-            <div class="entry-desc">Founded a digital gallery and academy on the blockchain. Worked with ±80 contemporary generative artists and reached 1k+ collectors &amp; students.</div>
-            <div class="stack">
-              <span class="tag">Tezos</span>
-              <span class="tag">Stripe</span>
-              <span class="tag">NFTs</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="entry">
-          <div class="logo"><img src="logos/kaloh.jpg" alt="Kaloh's Newsletter"></div>
-          <div class="entry-body">
-            <div class="entry-company"><a href="https://kaloh.xyz" target="_blank" rel="noopener">Kaloh's Newsletter <span class="ext-icon">↗</span></a></div>
-            <div class="entry-role">Author</div>
-            <div class="entry-meta">May 2021 – Present · Remote</div>
-            <div class="entry-desc">Bestselling Substack covering blockchain, digital assets and markets.</div>
-            <div class="stack">
-              <span class="tag">Email Marketing</span>
-              <span class="tag">Dune</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="entry">
-          <div class="logo"><img src="logos/rankup.jpg" alt="RankUp.ai"></div>
-          <div class="entry-body">
-            <div class="entry-company">RankUp.ai</div>
-            <div class="entry-role">Co-Founder</div>
-            <div class="entry-meta">Sep 2020 – Sep 2021 · Remote</div>
-            <div class="entry-desc">Founded an HR platform applying machine learning to match professionals with career opportunities.</div>
-            <div class="stack">
-              <span class="tag">Python</span>
+            <div class="entry-meta">Sep 2020 – Present · Remote</div>
+            <div class="entry-desc">Independent studio where I found and build products across AI, crypto and media.</div>
+            <div class="subprojects">
+              <details class="sub">
+                <summary>
+                  <span class="sub-logo"><img src="logos/indexy.jpg" alt="Indexy"></span>
+                  <span class="sub-name"><a href="https://indexy.xyz" target="_blank" rel="noopener">Indexy <span class="ext-icon">↗</span></a></span>
+                  <span class="sub-chevron">▶</span>
+                </summary>
+                <div class="sub-body">
+                  <div class="entry-role">Founder</div>
+                  <div class="entry-meta">Feb 2025 – Present · Remote</div>
+                  <div class="entry-desc">Founded an analytics and financial platform for AI-powered crypto indexes with 10k users, 1.6k indexes and 5k tracked assets.</div>
+                  <div class="stack">
+                    <span class="tag">Ethereum/Base</span>
+                    <span class="tag">Privy</span>
+                    <span class="tag">Coingecko</span>
+                    <span class="tag">SQL</span>
+                    <span class="tag">Render</span>
+                  </div>
+                </div>
+              </details>
+              <details class="sub">
+                <summary>
+                  <span class="sub-logo"><img src="logos/blind.gallery.jpg" alt="Blind Gallery"></span>
+                  <span class="sub-name"><a href="https://blindgallery.xyz" target="_blank" rel="noopener">Blind Gallery & Academy <span class="ext-icon">↗</span></a></span>
+                  <span class="sub-chevron">▶</span>
+                </summary>
+                <div class="sub-body">
+                  <div class="entry-role">Founder</div>
+                  <div class="entry-meta">Jun 2022 – Mar 2025 · Remote</div>
+                  <div class="entry-desc">Founded a digital gallery and academy on the blockchain. Worked with ±80 contemporary generative artists and reached 1k+ collectors &amp; students.</div>
+                  <div class="stack">
+                    <span class="tag">Tezos</span>
+                    <span class="tag">Stripe</span>
+                    <span class="tag">NFTs</span>
+                  </div>
+                </div>
+              </details>
+              <details class="sub">
+                <summary>
+                  <span class="sub-logo"><img src="logos/kaloh.jpg" alt="Kaloh's Newsletter"></span>
+                  <span class="sub-name"><a href="https://kaloh.xyz" target="_blank" rel="noopener">Kaloh's Newsletter <span class="ext-icon">↗</span></a></span>
+                  <span class="sub-chevron">▶</span>
+                </summary>
+                <div class="sub-body">
+                  <div class="entry-role">Author</div>
+                  <div class="entry-meta">May 2021 – Present · Remote</div>
+                  <div class="entry-desc">Bestselling Substack covering blockchain, digital assets and markets.</div>
+                  <div class="stack">
+                    <span class="tag">Email Marketing</span>
+                    <span class="tag">Dune</span>
+                  </div>
+                </div>
+              </details>
+              <details class="sub">
+                <summary>
+                  <span class="sub-logo"><img src="logos/rankup.jpg" alt="RankUp.ai"></span>
+                  <span class="sub-name">RankUp.ai</span>
+                  <span class="sub-chevron">▶</span>
+                </summary>
+                <div class="sub-body">
+                  <div class="entry-role">Co-Founder</div>
+                  <div class="entry-meta">Sep 2020 – Sep 2021 · Remote</div>
+                  <div class="entry-desc">Founded an HR platform applying machine learning to match professionals with career opportunities.</div>
+                  <div class="stack">
+                    <span class="tag">Python</span>
+                  </div>
+                </div>
+              </details>
             </div>
           </div>
         </div>
