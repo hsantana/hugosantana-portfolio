@@ -351,6 +351,27 @@
       letter-spacing: 0.02em;
     }
 
+    /* ── Inactive projects ────────────────────────────────── */
+    .status {
+      display: inline-block;
+      margin-left: 6px;
+      font-size: 10px;
+      font-weight: 500;
+      color: #999;
+      border: 1px solid #e0e0e0;
+      border-radius: 999px;
+      padding: 1px 7px;
+      vertical-align: middle;
+      position: relative;
+      top: -1px;
+    }
+
+    .project.inactive .project-logo { filter: grayscale(1); opacity: 0.6; }
+    .project.inactive .project-name a { color: #888; }
+    .project.inactive .project-name a:hover { color: #111; }
+    .project.inactive .project-desc,
+    .project.inactive .tag { color: #999; }
+
     /* ── Studies section ──────────────────────────────────── */
     .studies {
       margin-top: 40px;
@@ -673,10 +694,10 @@
           </div>
         </div>
 
-        <div class="project">
+        <div class="project inactive">
           <div class="project-logo"><img src="maplo-icon.png" alt="Maplo"></div>
           <div class="project-body">
-            <div class="project-name"><a href="https://maplo.ai" target="_blank" rel="noopener">Maplo.ai <span class="ext-icon">↗</span></a></div>
+            <div class="project-name"><a href="https://maplo.ai" target="_blank" rel="noopener">Maplo.ai <span class="ext-icon">↗</span></a><span class="status">Sunset</span></div>
             <div class="project-date">February 2026</div>
             <div class="project-desc">Discover and map companies' processes from audio interviews.</div>
             <div class="stack">
