@@ -162,8 +162,17 @@
     .header .bio {
       font-size: 16px;
       color: #222;
-      white-space: nowrap;
+      max-width: 780px;
     }
+
+    .header .bio a {
+      color: #111;
+      text-decoration: underline;
+      text-decoration-color: #ccc;
+      text-underline-offset: 3px;
+    }
+
+    .header .bio a:hover { text-decoration-color: #111; }
 
     /* ── Divider ──────────────────────────────────────────── */
     hr {
@@ -472,9 +481,6 @@
     @media (max-width: 640px) {
       .page { padding: 32px 20px 48px; }
 
-      /* Bio: allow wrapping on small screens */
-      .header .bio { white-space: normal; }
-
       /* Stack columns vertically */
       .columns { grid-template-columns: 1fr; gap: 0; }
       .col-projects { margin-top: 32px; }
@@ -621,7 +627,10 @@
         <button class="contact-link" onclick="openModal()"><span class="wave-hand">👋</span> Say Hi</button>
 
       </nav>
-      <p class="bio">Product person and Data Scientist interested in AI, Blockchain and Startups. Based in Spain.</p>
+      <p class="bio">
+        Growth at TheirStack. Writing <a href="https://agentledco.substack.com" target="_blank" rel="noopener">Agent-led Growth</a> on how AI is changing the way companies grow.<br>
+        Ex-Celonis PM, multi-time founder, data scientist. 14+ years building software in Europe and the Americas.
+      </p>
     </header>
 
     <hr />
