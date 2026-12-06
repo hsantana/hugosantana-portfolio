@@ -101,6 +101,25 @@
       margin: 0;
     }
 
+    .location {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      margin-top: 2px;
+      font-size: 14px;
+      color: #888;
+    }
+
+    .location .flag {
+      width: 18px;
+      height: 12px;
+      border-radius: 2px;
+      box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.06);
+      display: block;
+    }
+
+    .location span { margin-left: 3px; }
+
     .header .links {
       display: flex;
       align-items: center;
@@ -170,6 +189,7 @@
       text-decoration: underline;
       text-decoration-color: #ccc;
       text-underline-offset: 3px;
+      white-space: nowrap;
     }
 
     .header .bio a:hover { text-decoration-color: #111; }
@@ -598,7 +618,14 @@
         <div class="avatar">
           <img src="https://pbs.twimg.com/profile_images/2025978496145559552/tb8wWibT_400x400.jpg" alt="Hugo A. Santana">
         </div>
-        <h1>Hugo A. Santana</h1>
+        <div>
+          <h1>Hugo A. Santana</h1>
+          <div class="location">
+            <svg class="flag" viewBox="0 0 24 16" role="img" aria-label="Venezuela"><title>Venezuela</title><rect width="24" height="16" fill="#cf142b"/><rect width="24" height="10.67" fill="#00247d"/><rect width="24" height="5.33" fill="#ffcc00"/><circle cx="6.17" cy="10.48" r="0.75" fill="#fff"/><circle cx="7.25" cy="8.61" r="0.75" fill="#fff"/><circle cx="8.90" cy="7.23" r="0.75" fill="#fff"/><circle cx="10.92" cy="6.49" r="0.75" fill="#fff"/><circle cx="13.08" cy="6.49" r="0.75" fill="#fff"/><circle cx="15.10" cy="7.23" r="0.75" fill="#fff"/><circle cx="16.75" cy="8.61" r="0.75" fill="#fff"/><circle cx="17.83" cy="10.48" r="0.75" fill="#fff"/></svg>
+            <svg class="flag" viewBox="0 0 24 16" role="img" aria-label="Spain"><title>Spain</title><rect width="24" height="16" fill="#aa151b"/><rect y="4" width="24" height="8" fill="#f1bf00"/></svg>
+            <span>A Coruña, Spain</span>
+          </div>
+        </div>
       </div>
       <nav class="links">
 
